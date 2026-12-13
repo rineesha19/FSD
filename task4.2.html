@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+        }
+
+        h2 {
+            text-align: center;
+        }
+
+        form {
+            background-color: white;
+            width: 450px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        fieldset {
+            margin-bottom: 15px;
+            padding: 15px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select {
+            margin-top: 5px;
+            padding: 8px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="date"],
+        select {
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>USER REGISTRATION FORM</h2>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name"
+                   placeholder="Enter your name"
+                   required aria-required="true">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email"
+                   required aria-required="true">
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob"
+                   required aria-required="true">
+
+            <label>Gender:</label>
+
+            <input type="radio" id="male" name="gender"
+                   value="Male" required aria-required="true">
+            <label for="male" style="display:inline;">Male</label>
+
+            <input type="radio" id="female" name="gender"
+                   value="Female">
+            <label for="female" style="display:inline;">Female</label>
+
+            <input type="radio" id="other" name="gender"
+                   value="Other">
+            <label for="other" style="display:inline;">Other</label>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Account Information</legend>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password"
+                   minlength="6" required aria-required="true">
+
+            <label for="confirm">Confirm Password:</label>
+            <input type="password" id="confirm" name="confirm"
+                   minlength="6" required aria-required="true">
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Skills and Other Details</legend>
+
+            <label>Skills:</label>
+
+            <input type="checkbox" id="html" name="skills" value="HTML">
+            <label for="html" style="display:inline;">HTML</label>
+
+            <input type="checkbox" id="css" name="skills" value="CSS">
+            <label for="css" style="display:inline;">CSS</label>
+
+            <input type="checkbox" id="python" name="skills" value="Python">
+            <label for="python" style="display:inline;">Python</label>
+
+            <label for="country">Country:</label>
+            <select id="country" name="country"
+                    required aria-required="true">
+                <option value="">Select Country</option>
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="UK">UK</option>
+                <option value="Australia">Australia</option>
+                <option value="Canada">Canada</option>
+            </select>
+
+            <label for="photo">Upload Profile Photo:</label>
+            <input type="file" id="photo" name="photo"
+                   accept="image/*" required aria-required="true">
+
+        </fieldset>
+
+        <div style="text-align:center;">
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+        </div>
+
+    </form>
+
+</body>
+</html>
