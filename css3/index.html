@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced Positioning and Float</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: lightgray;
+        }
+
+        /* Fixed Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            z-index: 1000;
+        }
+
+        h2 {
+            color: darkblue;
+        }
+
+        .section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+        }
+
+        /* Static Position */
+        .static-box {
+            position: static;
+            background-color: lightblue;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        /* Relative Position */
+        .relative-box {
+            position: relative;
+            top: 10px;
+            left: 30px;
+            background-color: lightgreen;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        /* Float Image */
+        .float-img {
+            float: left;
+            width: 150px;
+            height: 120px;
+            margin-right: 15px;
+            margin-bottom: 10px;
+        }
+
+        .clearfix::after {
+            content: "";
+            display: block;
+            clear: both;
+        }
+
+        /* Two Column Layout */
+        .container {
+            position: relative;
+            min-height: 250px;
+            background-color: white;
+            margin: 20px;
+            padding: 15px;
+        }
+
+        .sidebar {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            width: 180px;
+            height: 200px;
+            background-color: lightblue;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+
+        .content {
+            margin-left: 200px;
+            background-color: lightyellow;
+            padding: 15px;
+            min-height: 170px;
+        }
+
+        /* Sticky Example */
+        .sticky {
+            position: sticky;
+            top: 65px;
+            background-color: orange;
+            padding: 12px;
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Fixed Header -->
+    <header>
+        <h1>Advanced Positioning and Float</h1>
+    </header>
+
+    <main style="padding-top: 100px;">
+
+        <!-- Static and Relative -->
+        <div class="section">
+            <h2>1. Static and Relative Position</h2>
+
+            <div class="static-box">
+                Static Position Box
+            </div>
+
+            <div class="relative-box">
+                Relative Position Box
+            </div>
+        </div>
+
+        <!-- Float Image -->
+        <div class="section clearfix">
+            <h2>2. Float Image to the Left</h2>
+
+            <img class="float-img"
+                 src="https://picsum.photos/300/200"
+                 alt="Nature Image">
+
+            <p>
+                CSS float property is used to position an image
+                to the left or right of a paragraph. The text
+                automatically flows around the image. This
+                property is useful for creating simple article
+                layouts and making webpages attractive.
+            </p>
+        </div>
+
+        <!-- Absolute Sidebar and Fluid Content -->
+        <h2 style="margin-left: 20px;">3. Two Column Layout</h2>
+
+        <div class="container">
+
+            <div class="sidebar">
+                <h3>Sidebar</h3>
+                <p>Home</p>
+                <p>About</p>
+                <p>Contact</p>
+            </div>
+
+            <div class="content">
+                <h3>Main Content</h3>
+                <p>
+                    This is the fluid content area. It is placed
+                    beside the sidebar using margin-left.
+                    The sidebar uses absolute positioning inside
+                    a relative parent container.
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Sticky Position -->
+        <div class="section">
+            <h2>4. Sticky Position</h2>
+
+            <div class="sticky">
+                This is a Sticky Section Heading
+            </div>
+
+            <p>
+                Sticky positioning keeps an element in its normal
+                position until it reaches the specified top offset
+                while scrolling.
+            </p>
+
+            <p>
+                CSS positioning helps arrange elements on a webpage
+                according to the layout requirements.
+            </p>
+
+            <p>
+                Scroll down to observe the fixed header and sticky
+                heading behavior.
+            </p>
+
+            <p>
+                More content is added to demonstrate scrolling.
+                Positioning properties are useful for creating
+                different webpage layouts.
+            </p>
+
+            <p>
+                Static, relative, absolute, fixed and sticky are
+                the five main CSS positioning values.
+            </p>
+
+            <p>
+                Float allows text to wrap around images and other
+                elements.
+            </p>
+
+            <p>
+                This additional paragraph provides more scrolling
+                space to observe the positioning effects.
+            </p>
+        </div>
+
+    </main>
+
+</body>
+</html>
+
