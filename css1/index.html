@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors and Basic Styling</title>
+
+    <style>
+        /* Element Selector */
+        p {
+            color: blue;
+            font-size: 18px;
+        }
+
+        /* ID Selector */
+        #mydiv {
+            background-color: lightyellow;
+            padding: 15px;
+            border: 2px solid orange;
+        }
+
+        /* Class Selector */
+        .special {
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Attribute Selector */
+        a[href*="http"] {
+            color: green;
+            text-decoration: none;
+        }
+
+        /* Pseudo-class */
+        a:hover {
+            color: red;
+            text-decoration: underline;
+        }
+
+        /* Pseudo-element */
+        p::first-letter {
+            font-size: 30px;
+            color: purple;
+            font-weight: bold;
+        }
+
+        /* nth-child Selector */
+        li:nth-child(even) {
+            background-color: lightblue;
+        }
+
+        /* Before Pseudo-element */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Selectors Demonstration</h1>
+
+    <h2>Introduction</h2>
+
+    <p>
+        CSS is used to style HTML elements and make webpages attractive.
+    </p>
+
+    <p>
+        Different selectors are used to target specific HTML elements.
+    </p>
+
+    <div id="mydiv">
+        <h2>Unique ID Section</h2>
+        <p>This div is styled using an ID selector.</p>
+    </div>
+
+    <h2>My Favorite Subjects</h2>
+
+    <ul>
+        <li class="special">Artificial Intelligence</li>
+        <li>Machine Learning</li>
+        <li class="special">Data Structures</li>
+        <li>Database Management</li>
+        <li class="special">Python Programming</li>
+        <li>Computer Networks</li>
+    </ul>
+
+    <h2>Useful Links</h2>
+
+    <a href="https://www.google.com">Visit Google</a>
+
+    <br><br>
+
+    <a href="https://www.wikipedia.org">Visit Wikipedia</a>
+
+</body>
+</html>
+
