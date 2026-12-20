@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Box Model</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightgray;
+            margin: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        /* Three adjacent boxes */
+        .box {
+            width: 200px;
+            height: 120px;
+            padding: 20px;
+            margin: 10px;
+            border: 3px solid;
+            display: inline-block;
+            text-align: center;
+            background-color: white;
+            border-radius: 15px;
+            vertical-align: top;
+        }
+
+        .box1 {
+            border-color: red;
+        }
+
+        .box2 {
+            border-color: green;
+        }
+
+        .box3 {
+            border-color: blue;
+        }
+
+        /* Block display */
+        .block {
+            display: block;
+            background-color: lightblue;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        /* Inline display */
+        .inline {
+            display: inline;
+            background-color: lightpink;
+            padding: 10px;
+        }
+
+        /* Inline-block display */
+        .inlineblock {
+            display: inline-block;
+            background-color: lightgreen;
+            width: 150px;
+            height: 50px;
+            padding: 10px;
+            margin: 10px;
+        }
+
+        /* Content-box */
+        .content {
+            box-sizing: content-box;
+            width: 200px;
+            padding: 20px;
+            border: 5px solid red;
+            margin: 10px;
+            background-color: lightyellow;
+        }
+
+        /* Border-box */
+        .border {
+            box-sizing: border-box;
+            width: 200px;
+            padding: 20px;
+            border: 5px solid blue;
+            margin: 10px;
+            background-color: lightcyan;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Box Model and Layout</h1>
+
+    <h2>1. Three Adjacent Boxes</h2>
+
+    <div class="box box1">
+        Box 1
+        <p>Red Border</p>
+    </div>
+
+    <div class="box box2">
+        Box 2
+        <p>Green Border</p>
+    </div>
+
+    <div class="box box3">
+        Box 3
+        <p>Blue Border</p>
+    </div>
+
+    <h2>2. Display: Block</h2>
+
+    <div class="block">Block Element 1</div>
+    <div class="block">Block Element 2</div>
+
+    <h2>3. Display: Inline</h2>
+
+    <span class="inline">Inline Element 1</span>
+    <span class="inline">Inline Element 2</span>
+
+    <h2>4. Display: Inline-Block</h2>
+
+    <div class="inlineblock">Inline Block 1</div>
+    <div class="inlineblock">Inline Block 2</div>
+    <div class="inlineblock">Inline Block 3</div>
+
+    <h2>5. Box Sizing: Content-Box</h2>
+
+    <div class="content">
+        Content Box
+    </div>
+
+    <h2>6. Box Sizing: Border-Box</h2>
+
+    <div class="border">
+        Border Box
+    </div>
+
+</body>
+</html>
