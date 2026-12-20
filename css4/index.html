@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Navigation Bar</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: lightgray;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+
+        /* Navigation Bar */
+        nav {
+            background-color: darkblue;
+            padding: 10px;
+        }
+
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        li {
+            display: inline-block;
+            margin: 10px;
+        }
+
+        li a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            display: inline-block;
+        }
+
+        li a:hover {
+            background-color: orange;
+            color: black;
+            border-radius: 5px;
+        }
+
+        /* Main Content */
+        .content {
+            text-align: center;
+            padding: 30px;
+        }
+
+        /* Responsive Media Query */
+        @media (max-width: 600px) {
+
+            li {
+                display: block;
+                margin: 5px;
+            }
+
+            li a {
+                display: block;
+            }
+
+            nav {
+                background-color: darkgreen;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>My Website</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="content" id="home">
+        <h2>Welcome to My Website</h2>
+        <p>This is a simple responsive navigation bar.</p>
+    </div>
+
+    <div class="content" id="about">
+        <h2>About</h2>
+        <p>Learn more about our website.</p>
+    </div>
+
+    <div class="content" id="services">
+        <h2>Services</h2>
+        <p>Explore our services.</p>
+    </div>
+
+    <div class="content" id="contact">
+        <h2>Contact</h2>
+        <p>Contact us for more information.</p>
+    </div>
+
+</body>
+</html>
